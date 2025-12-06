@@ -348,6 +348,9 @@ public class InputHandler
                     mutableInput.setLeft(left);
                     mutableInput.setRight(right);
                 }
+                else if (localPlayer.getAbilities().flying) {
+                    localPlayer.setDeltaMovement(0, localPlayer.getDeltaMovement().y, 0);
+                }
 
                 mutableInput.apply();
             }
